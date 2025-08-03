@@ -1,2 +1,3 @@
 # Python-pr1
-First repository
+a="Garvit"
+print(a)
